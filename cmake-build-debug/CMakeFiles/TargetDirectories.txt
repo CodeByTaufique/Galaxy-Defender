@@ -1,0 +1,3 @@
+/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir
+/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/rebuild_cache.dir

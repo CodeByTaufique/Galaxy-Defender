@@ -1,0 +1,116 @@
+[
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Animation.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Animation.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Animation.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Animation.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Asteroid.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Asteroid.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Asteroid.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Asteroid.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Audio.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Audio.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Audio.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Audio.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Boss.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Boss.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Boss.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Boss.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Bullet.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Bullet.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Bullet.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Bullet.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Camera.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Camera.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Camera.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Camera.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Collision.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Collision.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Collision.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Collision.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Enemy.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Enemy.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Enemy.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Enemy.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Explosion.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Explosion.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Explosion.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Explosion.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Game.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Game.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Game.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Game.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/HUD.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/HUD.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/HUD.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/HUD.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Level.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Level.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Level.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Level.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Menu.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Menu.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Menu.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Menu.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Particle.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Particle.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Particle.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Particle.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Player.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Player.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Player.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Player.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/PowerUp.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/PowerUp.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/PowerUp.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/PowerUp.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Texture.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Texture.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Texture.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Texture.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/Timer.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/Timer.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/Timer.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/Timer.cpp.o"
+},
+{
+  "directory": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/Users/taufiquehassan/Documents/GalaxyDefender/include -I/opt/homebrew/include -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/GalaxyDefender.dir/src/main.cpp.o -c /Users/taufiquehassan/Documents/GalaxyDefender/src/main.cpp",
+  "file": "/Users/taufiquehassan/Documents/GalaxyDefender/src/main.cpp",
+  "output": "/Users/taufiquehassan/Documents/GalaxyDefender/cmake-build-debug/CMakeFiles/GalaxyDefender.dir/src/main.cpp.o"
+}
+]
